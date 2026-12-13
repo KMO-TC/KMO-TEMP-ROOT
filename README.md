@@ -2,8 +2,9 @@
 
 Free Tool 
 
-Download zip
+Download setup file 
 
+https://mega.nz/file/5WgT3BrR#ZL9TLGnTqwOhCX5deUrJmwPipxobthEpqnWUIDWDthM
 
 
 Login 
